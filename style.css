@@ -1,0 +1,139 @@
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #ffffff;
+  color: #222;
+  text-align: center;
+  padding: 20px;
+  position: relative;
+}
+
+h1 {
+  color: #0078d7; /* Heading blue remains same */
+  margin-bottom: 20px;
+  font-size: 2em; /* normal heading size */
+  font-weight: 700;
+}
+
+/* Labels - left aligned */
+.label {
+  display: block;
+  text-align: left;
+  width: 90%;
+  margin: 10px auto 5px;
+  font-weight: 600;
+  color: #333; /* Light mode label color */
+  font-size: 16px;
+}
+
+/* Textarea */
+textarea {
+  width: 90%;
+  height: 200px;
+  margin: 10px auto 20px;
+  font-family: Consolas, monospace;
+  font-size: 16px;
+  background: #fafafa;
+  color: #000;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  padding: 10px;
+  outline: none;
+}
+
+textarea:focus {
+  border-color: #0078d7;
+}
+
+/* Buttons */
+.button-container {
+  width: 100%;
+  text-align: center;
+  margin: 15px 0;
+}
+
+button {
+  background-color: #0078d7; /* Keep blue in both modes */
+  color: white;
+  font-weight: bold;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.2s ease-in-out;
+}
+
+button:hover {
+  background-color: #005a9e;
+}
+
+/* Output box */
+#output {
+  margin-top: 10px;
+  text-align: left;
+  width: 90%;
+  margin-left: auto;
+  margin-right: auto;
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  min-height: 40px;
+}
+
+#output ul {
+  list-style: disc;
+  margin-left: 20px;
+}
+
+#output h3 {
+  color: #c00;
+}
+
+/* Dark mode styles */
+body.dark {
+  background-color: #121212;
+  color: #f0f0f0; /* Default text */
+}
+
+body.dark textarea {
+  background-color: #1e1e1e;
+  color: #f0f0f0;
+  border-color: #555;
+}
+
+body.dark #output {
+  background-color: #1e1e1e;
+  color: #f0f0f0;
+  border-color: #555;
+}
+
+/* Keep heading and buttons blue in dark mode */
+body.dark h1 {
+  color: #0078d7; /* Heading stays blue */
+}
+
+/* Dark mode label color white */
+body.dark .label {
+  color: #fff;
+}
+
+/* Dark mode button - top right */
+.dark-mode-btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background-color: #0078d7;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 12px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.2s ease-in-out;
+  z-index: 1000;
+}
+
+.dark-mode-btn:hover {
+  background-color: #005a9e;
+}
